@@ -4,6 +4,8 @@
 
 Une petite fenêtre sur la maison : une application pour Home Assistant dans la barre des tâches de Windows 11, inspirée de l’app Maison d’Apple.
 
+<p align="center"><img src="docs/screenshot.png" alt="Le panneau Lucarne-HA au-dessus de la barre des tâches" width="420"></p>
+
 ## Fonctions
 
 - Tuiles pour les lumières, scènes, scripts, prises, ventilateurs et volets

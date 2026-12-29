@@ -4,6 +4,8 @@
 
 A small window onto your home: a Windows 11 system tray app for Home Assistant, inspired by Apple’s Home app.
 
+<p align="center"><img src="docs/screenshot.png" alt="Lucarne-HA panel above the Windows taskbar" width="420"></p>
+
 ## Features
 
 - Tiles for lights, scenes, scripts, switches, fans and covers
