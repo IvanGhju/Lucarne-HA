@@ -1,8 +1,12 @@
-# Lucarne-HA
+# Lucarne-HA : Home Assistant dans la barre des tâches de Windows 11
 
 [English](README.md) | **Français**
 
-Une petite fenêtre sur la maison : une application pour Home Assistant dans la barre des tâches de Windows 11, inspirée de l’app Maison d’Apple.
+Lucarne-HA est un **client pour [Home Assistant](https://www.home-assistant.io/)**. Il permet de piloter ses lumières, scènes et autres appareils depuis la barre des tâches de Windows 11, dans un style inspiré de l’app Maison d’Apple.
+
+**Il faut un serveur Home Assistant en fonctionnement.** L’application ne pilote aucun appareil par elle-même : toutes les commandes passent par votre Home Assistant.
+
+*Projet indépendant, non affilié à Home Assistant.*
 
 <p align="center"><img src="docs/screenshot.png" alt="Le panneau Lucarne-HA au-dessus de la barre des tâches" width="420"></p>
 
@@ -17,7 +21,10 @@ Une petite fenêtre sur la maison : une application pour Home Assistant dans la 
 
 ## Installation
 
-Il faut Windows 11 et Python 3.
+Il faut :
+
+- un serveur Home Assistant accessible depuis le PC
+- Windows 11 et Python 3
 
 ```powershell
 py -m pip install -r requirements.txt

@@ -1,8 +1,12 @@
-# Lucarne-HA
+# Lucarne-HA: Home Assistant in your Windows 11 tray
 
 **English** | [Français](README.fr.md)
 
-A small window onto your home: a Windows 11 system tray app for Home Assistant, inspired by Apple’s Home app.
+Lucarne-HA is a **client for [Home Assistant](https://www.home-assistant.io/)**. It lets you control your lights, scenes and other devices from the Windows 11 system tray, in a style inspired by Apple’s Home app.
+
+**You need a running Home Assistant server.** The app does not control any device on its own: every command goes through your Home Assistant.
+
+*Independent project, not affiliated with Home Assistant.*
 
 <p align="center"><img src="docs/screenshot.png" alt="Lucarne-HA panel above the Windows taskbar" width="420"></p>
 
@@ -17,7 +21,10 @@ A small window onto your home: a Windows 11 system tray app for Home Assistant, 
 
 ## Installation
 
-Requires Windows 11 and Python 3.
+Requires:
+
+- a Home Assistant server reachable from your PC
+- Windows 11 and Python 3
 
 ```powershell
 py -m pip install -r requirements.txt
